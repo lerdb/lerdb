@@ -9,13 +9,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 December 2026 - To: 26 December 2026
+From: 20 December 2026 - To: 27 December 2026
 
-Total Time: 29 hrs 1 min
+Total Time: 31 hrs 37 mins
 
-Other             13 hrs 13 mins        >>>>>>>>-----------------   31.29 %
-Markdown          9 hrs 55 mins         >>>>>>-------------------   23.51 %
-Kotlin            8 hrs 45 mins         >>>>>--------------------   20.74 %
+Other             14 hrs 50 mins        >>>>>>>>-----------------   31.95 %
+Kotlin            11 hrs 54 mins        >>>>>>-------------------   25.63 %
+Markdown          10 hrs 8 mins         >>>>>--------------------   21.81 %
 ```
 
 <!--END_SECTION:waka-->
